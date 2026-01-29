@@ -45,8 +45,9 @@ El dataset incluye características como:
 
 ## 📺 Sustentación en Video
 
-Puedes ver la explicación detallada y sustentación del proyecto en el siguiente enlace:
-👉 [Video de Sustentación](https://youtu.be/-ZiCgn4ML3o)
+Puedes ver la explicación detallada y sustentación del proyecto haciendo clic en la imagen a continuación:
+
+[![Ver video de sustentación](https://img.youtube.com/vi/-ZiCgn4ML3o/0.jpg)](https://youtu.be/-ZiCgn4ML3o)
 
 ---
 
