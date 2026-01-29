@@ -1,0 +1,21 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+
+# OS generated files
+.DS_Store
+Thumbs.db
